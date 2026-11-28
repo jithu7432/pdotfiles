@@ -159,7 +159,7 @@ exec "feh --bg-scale ~/.local/share/wallpapers.png"
 exec alacritty
 
 # screenshot to clipboard
-bindsym $mod+Shift+s exec --no-startup-id maim --select | xclip -selection clipboard -t image/png
+bindsym Ctrl+6 exec --no-startup-id maim --select | xclip -selection clipboard -t image/png
 bindsym $mod+Tab workspace next
 
 client.focused     #555555 #555555 #ffffff #2e9ef4 #470a0a
