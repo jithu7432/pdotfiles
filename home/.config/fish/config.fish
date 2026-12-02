@@ -20,8 +20,4 @@ if status is-interactive
         set -gx FZF_DISABLE_KEYBINDINGS 1
 
         set -g __fish_git_prompt_showdirtystate 1
-
-        if type -q setxkbmap; and set -q DISPLAY
-            setxkbmap -option caps:swapescape
-        end
 end
