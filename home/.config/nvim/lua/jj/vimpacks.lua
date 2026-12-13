@@ -1,8 +1,8 @@
 vim.pack.add({
 	{ src = "https://github.com/nvim-lua/plenary.nvim" },
+	{ src = "https://github.com/nvim-telescope/telescope.nvim", version = "next" },
 	{ src = "https://github.com/nvim-telescope/telescope-live-grep-args.nvim" },
-	{ src = "https://github.com/nvim-telescope/telescope.nvim" },
-	{ src = "https://github.com/nvim-treesitter/nvim-treesitter", branch = "main" },
+	{ src = "https://github.com/nvim-treesitter/nvim-treesitter", version = "main" },
 	{ src = "https://github.com/airblade/vim-rooter" },
 	{ src = "https://github.com/jiangmiao/auto-pairs" },
 	{ src = "https://github.com/junegunn/vim-easy-align" },
