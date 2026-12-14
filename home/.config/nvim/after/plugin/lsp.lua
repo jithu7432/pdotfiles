@@ -15,6 +15,7 @@ vim.lsp.enable("tailwindcss")
 vim.lsp.enable("html")
 vim.lsp.enable("nginx_language_server")
 vim.lsp.enable("sqruff")
+vim.lsp.enable("fish_lsp")
 
 if vim.fn.has("win32") ~= 1 then
 	vim.lsp.enable("bashls")
@@ -30,18 +31,8 @@ vim.lsp.config("roslyn_ls", {
 })
 vim.lsp.enable("roslyn_ls")
 
-vim.lsp.config["astro"] = {
-	init_options = {
-		typescript = {
-			tsdk = "/usr/lib/node_modules/typescript/lib",
-		},
-	},
-}
+vim.lsp.config["astro"] = { init_options = { typescript = { tsdk = "/usr/lib/node_modules/typescript/lib" } } }
 vim.lsp.enable("astro")
 
-vim.lsp.config("jsonls", {
-	init_options = {
-		provideFormatter = false,
-	},
-})
+vim.lsp.config("jsonls", { init_options = { provideFormatter = false } })
 vim.lsp.enable("jsonls")
