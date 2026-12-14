@@ -1,7 +1,8 @@
 #/usr/bin/fish
+
 abbr -a c clear
 abbr -a cls clear
-abbr -a l 'exa  -l'
+abbr -a l 'exa -l'
 abbr -a la 'exa -Ah'
 abbr -a leet 'pushd ~/code/leetcode && nvim +"luafile nvim.lua" && popd'
 abbr -a ll 'exa -la'
