@@ -1,28 +1,20 @@
 #/usr/bin/fish
-
-alias c=clear
-alias cls=clear
-
-alias l='exa -l'
-alias la='exa -Ah'
-alias ll='exa -la'
-alias ls='exa'
-
-alias ccc='curl ip-api.com'
-alias leet='pushd ~/code/leetcode && vim +"luafile nvim.lua" && popd'
-
-alias nau='thunar'
-alias tlmgr='/usr/share/texmf-dist/scripts/texlive/tlmgr.pl --usermode'
-alias touchenv='echo ". .venv/bin/activate.fish" > .env'
-
-alias vim=nvim
-alias vimg='vim +G'
-alias webp2gif='magick mogrify -format gif *.webp && rm *.webp'
-
-alias tt=tmux
+abbr -a c clear
+abbr -a cls clear
+abbr -a l 'exa  -l'
+abbr -a la 'exa -Ah'
+abbr -a leet 'pushd ~/code/leetcode && vim +"luafile nvim.lua" && popd'
+abbr -a ll 'exa -la'
+abbr -a ls exa
+abbr -a tt tmux
+abbr -a vim nvim
+abbr -a vimg nvim +G
 
 function ff
-    cd $(FZF_DEFAULT_COMMAND='fd -td' fzf)
+    set -l dir (fd --type d . | fzf)
+    if test -n "$dir"
+        cd -- "$dir"
+    end
 end
 
 function yy
@@ -38,4 +30,3 @@ function yy
         return 1
     end
 end
-
