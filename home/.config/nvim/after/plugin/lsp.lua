@@ -15,10 +15,11 @@ vim.lsp.enable("tailwindcss")
 vim.lsp.enable("html")
 vim.lsp.enable("nginx_language_server")
 vim.lsp.enable("sqruff")
-vim.lsp.enable("fish_lsp")
+vim.lsp.enable("dartls")
 
 if vim.fn.has("win32") ~= 1 then
 	vim.lsp.enable("bashls")
+	vim.lsp.enable("fish_lsp")
 end
 
 vim.lsp.config("roslyn_ls", {
